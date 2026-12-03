@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Tue Dec  1 19:01:56 UTC 2026
+Generated on: Thu Dec  3 00:14:58 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -9,13 +9,13 @@ Generated on: Tue Dec  1 19:01:56 UTC 2026
 [0m[36m20[0m [0m[36m│[0m [0m[31munlicensed[0m = "deny"
    [0m[36m│[0m [0m[31m━━━━━━━━━━[0m
 
-2026-12-01 19:01:56 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
+2026-12-03 00:14:59 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
 ```
 ---
 ## 🔍 Vulnerability Advisory Scans (cargo-audit)
 ```text
 [0m[0m[1m[32m    Fetching[0m advisory database from `https://github.com/RustSec/advisory-db.git`
-[0m[0m[1m[32m      Loaded[0m 1594 security advisories (from /home/runner/.cargo/advisory-db)
+[0m[0m[1m[32m      Loaded[0m 1596 security advisories (from /home/runner/.cargo/advisory-db)
 [0m[0m[1m[32m    Updating[0m crates.io index
 [0m[0m[1m[32m    Scanning[0m Cargo.lock for vulnerabilities (829 crate dependencies)
 [0m[0m[1m[31mCrate:    [0m crypto-bigint
@@ -359,12 +359,16 @@ Generated on: Tue Dec  1 19:01:56 UTC 2026
 [0m[0m[1m[33mVersion:  [0m 1.14.0
 [0m[0m[1m[33mWarning:  [0m yanked
 
+[0m[0m[1m[33mCrate:    [0m pin-project-lite
+[0m[0m[1m[33mVersion:  [0m 0.2.17
+[0m[0m[1m[33mWarning:  [0m yanked
+
 [0m[0m[1m[33mCrate:    [0m spin
 [0m[0m[1m[33mVersion:  [0m 0.9.8
 [0m[0m[1m[33mWarning:  [0m yanked
 
 [0m[0m[1m[31merror:[0m 25 vulnerabilities found!
-[0m[0m[1m[33mwarning:[0m 18 allowed warnings found
+[0m[0m[1m[33mwarning:[0m 19 allowed warnings found
 ```
 ---
 ## 🧬 Mutation Gate: lending
