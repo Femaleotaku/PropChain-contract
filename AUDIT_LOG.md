@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Mon Dec  7 11:18:53 UTC 2026
+Generated on: Tue Dec  8 13:02:22 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -9,13 +9,13 @@ Generated on: Mon Dec  7 11:18:53 UTC 2026
 [0m[36m20[0m [0m[36m│[0m [0m[31munlicensed[0m = "deny"
    [0m[36m│[0m [0m[31m━━━━━━━━━━[0m
 
-2026-12-07 11:18:53 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
+2026-12-08 13:02:22 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
 ```
 ---
 ## 🔍 Vulnerability Advisory Scans (cargo-audit)
 ```text
 [0m[0m[1m[32m    Fetching[0m advisory database from `https://github.com/RustSec/advisory-db.git`
-[0m[0m[1m[32m      Loaded[0m 1626 security advisories (from /home/runner/.cargo/advisory-db)
+[0m[0m[1m[32m      Loaded[0m 1629 security advisories (from /home/runner/.cargo/advisory-db)
 [0m[0m[1m[32m    Updating[0m crates.io index
 [0m[0m[1m[32m    Scanning[0m Cargo.lock for vulnerabilities (829 crate dependencies)
 [0m[0m[1m[31mCrate:    [0m crypto-bigint
@@ -166,6 +166,14 @@ Generated on: Mon Dec  7 11:18:53 UTC 2026
 [0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0344
 [0m[0m[1m[31mSeverity: [0m 7.5 (high)
 [0m[0m[1m[31mSolution: [0m Upgrade to >=0.9.1
+
+[0m[0m[1m[31mCrate:    [0m serde_json
+[0m[0m[1m[31mVersion:  [0m 1.0.149
+[0m[0m[1m[31mTitle:    [0m Deserialization of `bool` in a map key can produce non-UTF-8 error message
+[0m[0m[1m[31mDate:     [0m 2026-12-06
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0659
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0659
+[0m[0m[1m[31mSolution: [0m Upgrade to >=1.0.156
 
 [0m[0m[1m[31mCrate:    [0m serde_json
 [0m[0m[1m[31mVersion:  [0m 1.0.149
@@ -383,7 +391,7 @@ Generated on: Mon Dec  7 11:18:53 UTC 2026
 [0m[0m[1m[33mVersion:  [0m 0.9.8
 [0m[0m[1m[33mWarning:  [0m yanked
 
-[0m[0m[1m[31merror:[0m 27 vulnerabilities found!
+[0m[0m[1m[31merror:[0m 28 vulnerabilities found!
 [0m[0m[1m[33mwarning:[0m 19 allowed warnings found
 ```
 ---
